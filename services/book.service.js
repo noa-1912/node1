@@ -1,7 +1,7 @@
 const { Book } = require("../models/book.model");
 
 //מערך ספרים
-const arrBooks = [
+let arrBooks = [
     new Book(1, "nameBook", "funny")
 ]
 
@@ -23,6 +23,10 @@ module.exports.print = () => {
     console.log(arrBooks);
 }
 
+//מחיקת ספר לפי מזהה id
+module.exports.deleteBookById = (id) => {
+    arrBooks = arrBooks.filter(book => book.id !== id);
+}
 
 
 
