@@ -28,5 +28,15 @@ module.exports.deleteBookById = (id) => {
     arrBooks = arrBooks.filter(book => book.id !== id);
 }
 
+//עדכון ספר אם הוא בהשאלה
+module.exports.uppdateBook = (id, status) => {
+    let Book = this.getBookById(id);
+    if (!Book) {
+        console.log("the book not found");
+    }
+
+    Book.status = status;
+}
+
 
 

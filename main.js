@@ -9,6 +9,8 @@ const { getBookById } = require("./services/book.service.js");
 const{print}=require("./services/book.service.js");
 //ייבוא פונקצית מחיקה
 const{deleteBookById}=require("./services/book.service.js");
+//ייבוא פוקציה עדכון
+const{uppdateBook}=require("./services/book.service.js");   
 
 console.log(Book);
 addBook(new Book(2, "booking", "afraid"));
@@ -22,4 +24,9 @@ print();
 //מחיקת ספר לפי מזהה id
 deleteBookById(1);
 console.log("after delete:");
+print();
+
+//עדכון ספר אם הוא בהשאלה
+uppdateBook(2, true);
+console.log("after uppdate:");
 print();
