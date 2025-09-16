@@ -1,4 +1,4 @@
-const {Book} = require("../models/book.model");
+const { Book } = require("../models/book.model");
 
 //מערך ספרים
 const arrBooks = [
@@ -9,8 +9,18 @@ const arrBooks = [
 //הוספת ספר למערך
 module.exports.addBook = (book) => {
     arrBooks.push(book);
-    console.log('array:',arrBooks);
-    
+    console.log('array:', arrBooks);
+
+}
+
+//החזרת ספר לפי מזהה id
+module.exports.getBookById = (id) => {
+    return arrBooks.find(book => book.id === id);
+}
+
+//הדפסת כל הספרים
+module.exports.print = () => {
+    console.log(arrBooks);
 }
 
 
