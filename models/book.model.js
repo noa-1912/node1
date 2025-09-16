@@ -1,13 +1,15 @@
-class Book{
+//ייצוא המחלקה לשימוש בקשבצים אחרים
+module.exports.Book = class Book{
     id;
     name;
-    kategory;
-    stutus;
+    category;
+    status;
 
     constructor(id, name, kategory){
         this.id = id;
         this.name = name;
-        this.kategory = kategory;
-        this.stutus = false;
+        this.category = kategory;
+        this.status = false;
     }
 }
+
